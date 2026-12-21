@@ -1,1 +1,0 @@
-BotArk Android build notes.
